@@ -70,7 +70,9 @@ Seed lấy mẫu: chuỗi `MinhMayMan-D25-plan-v1`. Khi cần một seed số, l
 
 ## 5. Thay đổi sau khóa (ghi giờ và lý do)
 
-Chưa có. Mọi thay đổi sau commit/push kế hoạch phải thêm dòng `thay đổi hh:mm: nội dung vì lý do`, giữ nguyên bản gốc trong lịch sử Git.
+thay đổi 2026-12-11 23:26 +0700: Tạm dừng mở thêm box T4 vì không xác định tổng lượt thực tế; người thực hành báo đã xem nhiều và không nhớ số lượt. Không tăng ngân sách 40, không khẳng định còn lượt và không thay đổi ngưỡng đã lập. Xem audit_budget_note.md. Tiếp tục thống kê bằng script và báo cáo; xử lý ngân sách cần Coach hướng dẫn.
+
+Mọi thay đổi sau commit/push kế hoạch phải thêm dòng `thay đổi hh:mm: nội dung vì lý do`, giữ nguyên bản gốc trong lịch sử Git.
 
 ## 6. Dùng AI và kiểm lại
 

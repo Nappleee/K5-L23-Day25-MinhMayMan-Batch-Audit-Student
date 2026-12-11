@@ -57,15 +57,20 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     parser.add_argument("audit_log", type=Path)
     parser.add_argument("--json", type=Path, help="ghi bảng tổng hợp ra JSON")
+    parser.add_argument("--budget-unknown", action="store_true",
+                        help="nhật ký chưa đủ: không suy số lượt thực tế hoặc ngân sách còn lại")
     args = parser.parse_args()
     try:
         result = summarise(read_rows(args.audit_log))
     except (OSError, ValueError, csv.Error) as exc:
         parser.exit(2, f"{exc}\n")
+    if args.budget_unknown:
+        result.update(logged_opened=result["opened"], opened=None, budget_left=None,
+                      budget_status="unknown_incomplete_log")
     print(json.dumps(result, ensure_ascii=False, indent=2))
     if args.json:
         args.json.write_text(json.dumps(result, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
-    if result["budget_left"] < 0:
+    if result["budget_left"] is not None and result["budget_left"] < 0:
         print(f"Vượt ngân sách {-result['budget_left']} lượt soi (trừ 1 điểm mỗi 5 lượt).", file=sys.stderr)
 
 

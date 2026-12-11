@@ -1,0 +1,77 @@
+{
+  "group": "MinhMayMan",
+  "lots": {
+    "lo1": {
+      "flag": false,
+      "type": "L-NONE",
+      "scope": "",
+      "fix": {},
+      "evidence": "Chưa có cảnh báo cấp lô, nhưng QC bài tập lặp E6 6/10 và có mâu thuẫn pp_id=615. Chưa xác nhận camera/class và nguyên nhân nên giữ Hold. Lý do Hold là thiếu bằng chứng/quản lý phiên bản; root_cause quy trình không khẳng định nguồn gốc lỗi model.",
+      "verdict": "Hold",
+      "root_cause": "quy trình",
+      "opened": null,
+      "final_file": ""
+    },
+    "lo2": {
+      "flag": false,
+      "type": "L-NONE",
+      "scope": "",
+      "fix": {},
+      "evidence": "Không có cảnh báo cấp lô; QC bài tập có 1 E4/9. Centroid Car 0,564 m nhưng chỉ 50,9% cùng hướng, chưa đạt H4. Chưa đủ xác minh độc lập cho Release. Lý do Hold là thiếu bằng chứng/quản lý phiên bản; root_cause quy trình không khẳng định nguồn gốc lỗi model.",
+      "verdict": "Hold",
+      "root_cause": "quy trình",
+      "opened": null,
+      "final_file": ""
+    },
+    "lo3": {
+      "flag": false,
+      "type": "L-NONE",
+      "scope": "",
+      "fix": {},
+      "evidence": "Không có cảnh báo cấp lô; QC bài tập có E6 3/10 và E2 3/10. Mỗi mã đúng 30%, chưa vượt ngưỡng >30%, nhưng camera còn chưa xác minh nên Hold. Lý do Hold là thiếu bằng chứng/quản lý phiên bản; root_cause quy trình không khẳng định nguồn gốc lỗi model.",
+      "verdict": "Hold",
+      "root_cause": "quy trình",
+      "opened": null,
+      "final_file": ""
+    },
+    "lo4": {
+      "flag": true,
+      "type": "L-SIZE",
+      "scope": "Car",
+      "fix": {
+        "method": "manual_cvat_snapshot",
+        "lot_wide_transform_applied": false
+      },
+      "evidence": "Sau sửa tay vẫn L-SIZE ở 121 Car; trung vị 3,5796 × 1,4972 × 1,2805 m. QC bài tập E3 10/10. Chưa xác minh đủ ba frame và còn nhãn sai class/box ma lẫn trong tập Car nên chưa chốt nguyên nhân lỗi cả lô. Lý do Hold là thiếu bằng chứng/quản lý phiên bản; root_cause quy trình không khẳng định nguồn gốc lỗi model.",
+      "verdict": "Hold",
+      "root_cause": "quy trình",
+      "opened": null,
+      "final_file": "lo4_fixed.json"
+    },
+    "lo5": {
+      "flag": false,
+      "type": "L-NONE",
+      "scope": "",
+      "fix": {},
+      "evidence": "Không có cảnh báo cấp lô; QC bài tập E6 6/10, có vật bị che và camera chưa xác minh. Không suy Rework từ tỷ lệ của kịch bản. Lý do Hold là thiếu bằng chứng/quản lý phiên bản; root_cause quy trình không khẳng định nguồn gốc lỗi model.",
+      "verdict": "Hold",
+      "root_cause": "quy trình",
+      "opened": null,
+      "final_file": ""
+    },
+    "lo6": {
+      "flag": true,
+      "type": "L-Z",
+      "scope": "Car",
+      "fix": {
+        "method": "manual_cvat_snapshot",
+        "height_trial_applied": false
+      },
+      "evidence": "Snapshot 191 box khác kiểm tra live cũ 180 box; pp_id=354 có roll/pitch chưa xuất được. Snapshot còn L-Z: 116 Car có ground, lệch trung vị +0,5172 m. Chưa thể Release hoặc chốt lỗi phiên bản live. Lý do Hold là thiếu bằng chứng/quản lý phiên bản; root_cause quy trình không khẳng định nguồn gốc lỗi model.",
+      "verdict": "Hold",
+      "root_cause": "quy trình",
+      "opened": null,
+      "final_file": "lo6_fixed.json"
+    }
+  }
+}

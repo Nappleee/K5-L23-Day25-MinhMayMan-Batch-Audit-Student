@@ -101,6 +101,25 @@ class FinalSubmissionTest(unittest.TestCase):
         self.assertEqual(messages, [])
         self.assertIn("lo1", out.getvalue())
 
+    def test_alphanumeric_school_id_matches_roster_report_and_final_additions(self):
+        from labkit.git_gate import check_member_reports, team_members, FINAL_ADDITIONS
+        (self.root / "TEAM.md").write_text(
+            "## Thành viên\n\n| MSSV | Họ và tên | Mã vai | Phần việc |\n"
+            "| --- | --- | --- | --- |\n| 2A202603351 | Bắc | P1 | QC |\n", encoding="utf-8")
+        name = "report/team/2A202603351_NguyenHoBac.md"
+        target = self.root / name
+        target.parent.mkdir(parents=True)
+        target.write_text("Report", encoding="utf-8")
+        self.assertEqual(team_members(self.root), {"2A202603351"})
+        check_member_reports(self.root, {name})
+        self.assertIsNotNone(FINAL_ADDITIONS.fullmatch(name))
+        for bad in ("../2A202603351", "2A 202603351", "2A202603351/"):
+            text = (self.root / "TEAM.md").read_text(encoding="utf-8")
+            (self.root / "TEAM.md").write_text(text.replace("2A202603351", bad), encoding="utf-8")
+            with self.assertRaises(ValueError):
+                team_members(self.root)
+            (self.root / "TEAM.md").write_text(text, encoding="utf-8")
+
 
     def test_missing_root_cause_warns_without_blocking_diagnosis(self):
         ket = self.root / "ket-qua"
