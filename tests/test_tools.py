@@ -15,7 +15,8 @@ import numpy as np
 
 ROOT = Path(__file__).resolve().parents[1]
 SCRIPTS = ROOT / "scripts"
-FRAMES = ("s01f00", "s01f20", "s02f00", "s02f20")
+# Eight frames give 24 cars, meeting the plan's 20-box / 3-frame minimum.
+FRAMES = ("s01f00", "s01f20", "s02f00", "s02f20", "s03f00", "s03f20", "s04f00", "s04f20")
 CAR_X = (10.0, 20.0, -12.0)
 AUDIT_FIELDS = "lot,frame,box_id,class,pass,reviewer,opened,code,level,scope,fixed,note".split(",")
 

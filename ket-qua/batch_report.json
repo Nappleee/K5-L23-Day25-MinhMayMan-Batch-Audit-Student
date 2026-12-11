@@ -1,0 +1,2344 @@
+[
+  {
+    "lot": "lo1",
+    "flag": false,
+    "type": "L-NONE",
+    "evidence": {
+      "class_stats": {
+        "Car": {
+          "n": 141,
+          "frames": 6,
+          "eligible": true,
+          "median_dimensions": {
+            "l": 4.0383,
+            "w": 1.728,
+            "h": 1.4882
+          },
+          "outside_rate_by_edge": {
+            "l": 0.23404255319148937,
+            "w": 0.36879432624113473,
+            "h": 0.0425531914893617
+          },
+          "inside_table_rate": 0.574468085106383,
+          "median_base": -1.6269,
+          "reference_base": -1.74,
+          "ground": {
+            "n": 131,
+            "frames": 6,
+            "eligible": true,
+            "median_offset": 0.06759149665832509,
+            "same_sign_rate": 0.22137404580152673
+          },
+          "centroid": {
+            "n": 103,
+            "frames": 6,
+            "eligible": true,
+            "median_vector": [
+              -0.16232715606689396,
+              -0.023399452209472926
+            ],
+            "norm": 0.16400499980326563,
+            "aligned_rate": 0.4854368932038835
+          },
+          "yaw": {
+            "n": 0,
+            "frames": 0,
+            "eligible": false,
+            "opposed_rate": null
+          },
+          "median_points": 56.0,
+          "box_flags": {
+            "E1": {
+              "count": null,
+              "total": 141,
+              "rate": null,
+              "implemented": false
+            },
+            "E2": {
+              "count": 50,
+              "total": 141,
+              "rate": 0.3546099290780142,
+              "implemented": true
+            },
+            "E3": {
+              "count": 1,
+              "total": 141,
+              "rate": 0.0070921985815602835,
+              "implemented": true
+            },
+            "E4": {
+              "count": null,
+              "total": 141,
+              "rate": null,
+              "implemented": false
+            },
+            "E5": {
+              "count": null,
+              "total": 141,
+              "rate": null,
+              "implemented": false
+            },
+            "E6": {
+              "count": 12,
+              "total": 141,
+              "rate": 0.0851063829787234,
+              "implemented": true
+            },
+            "E7": {
+              "count": null,
+              "total": 141,
+              "rate": null,
+              "implemented": false
+            },
+            "E8": {
+              "count": null,
+              "total": 141,
+              "rate": null,
+              "implemented": false
+            }
+          }
+        },
+        "Cyclist": {
+          "n": 69,
+          "frames": 6,
+          "eligible": true,
+          "median_dimensions": {
+            "l": 1.8896,
+            "w": 0.6954,
+            "h": 1.7532
+          },
+          "outside_rate_by_edge": {
+            "l": 0.07246376811594203,
+            "w": 0.0,
+            "h": 0.0
+          },
+          "inside_table_rate": 0.927536231884058,
+          "median_base": -1.18295,
+          "reference_base": -1.56,
+          "ground": {
+            "n": 67,
+            "frames": 6,
+            "eligible": true,
+            "median_offset": 0.20891248397827145,
+            "same_sign_rate": 0.4626865671641791
+          },
+          "centroid": {
+            "n": 58,
+            "frames": 6,
+            "eligible": true,
+            "median_vector": [
+              -0.20921226196289044,
+              0.23438507690429755
+            ],
+            "norm": 0.3141753249875976,
+            "aligned_rate": 0.5517241379310345
+          },
+          "yaw": {
+            "n": 35,
+            "frames": 6,
+            "eligible": true,
+            "opposed_rate": 0.2571428571428571
+          },
+          "median_points": 52.0,
+          "box_flags": {
+            "E1": {
+              "count": null,
+              "total": 69,
+              "rate": null,
+              "implemented": false
+            },
+            "E2": {
+              "count": 35,
+              "total": 69,
+              "rate": 0.5072463768115942,
+              "implemented": true
+            },
+            "E3": {
+              "count": 0,
+              "total": 69,
+              "rate": 0.0,
+              "implemented": true
+            },
+            "E4": {
+              "count": null,
+              "total": 69,
+              "rate": null,
+              "implemented": false
+            },
+            "E5": {
+              "count": null,
+              "total": 69,
+              "rate": null,
+              "implemented": false
+            },
+            "E6": {
+              "count": 4,
+              "total": 69,
+              "rate": 0.057971014492753624,
+              "implemented": true
+            },
+            "E7": {
+              "count": null,
+              "total": 69,
+              "rate": null,
+              "implemented": false
+            },
+            "E8": {
+              "count": null,
+              "total": 69,
+              "rate": null,
+              "implemented": false
+            }
+          }
+        },
+        "Pedestrian": {
+          "n": 9,
+          "frames": 4,
+          "eligible": false,
+          "median_dimensions": {
+            "l": 0.8786,
+            "w": 0.8151,
+            "h": 1.7239
+          },
+          "outside_rate_by_edge": {
+            "l": 0.2222222222222222,
+            "w": 0.0,
+            "h": 0.1111111111111111
+          },
+          "inside_table_rate": 0.6666666666666666,
+          "median_base": -1.13995,
+          "reference_base": -1.46,
+          "ground": {
+            "n": 9,
+            "frames": 4,
+            "eligible": false,
+            "median_offset": 0.12519989795684827,
+            "same_sign_rate": 0.3333333333333333
+          },
+          "centroid": {
+            "n": 3,
+            "frames": 3,
+            "eligible": false,
+            "median_vector": [
+              -0.09726742095947216,
+              0.19556388244628842
+            ],
+            "norm": 0.21841745190706002,
+            "aligned_rate": 0.3333333333333333
+          },
+          "yaw": {
+            "n": 0,
+            "frames": 0,
+            "eligible": false,
+            "opposed_rate": null
+          },
+          "median_points": 10.0,
+          "box_flags": {
+            "E1": {
+              "count": null,
+              "total": 9,
+              "rate": null,
+              "implemented": false
+            },
+            "E2": {
+              "count": 5,
+              "total": 9,
+              "rate": 0.5555555555555556,
+              "implemented": true
+            },
+            "E3": {
+              "count": 1,
+              "total": 9,
+              "rate": 0.1111111111111111,
+              "implemented": true
+            },
+            "E4": {
+              "count": null,
+              "total": 9,
+              "rate": null,
+              "implemented": false
+            },
+            "E5": {
+              "count": null,
+              "total": 9,
+              "rate": null,
+              "implemented": false
+            },
+            "E6": {
+              "count": 2,
+              "total": 9,
+              "rate": 0.2222222222222222,
+              "implemented": true
+            },
+            "E7": {
+              "count": null,
+              "total": 9,
+              "rate": null,
+              "implemented": false
+            },
+            "E8": {
+              "count": null,
+              "total": 9,
+              "rate": null,
+              "implemented": false
+            }
+          }
+        }
+      },
+      "rules": {
+        "batch_rule_base": {
+          "flag": false,
+          "type": "L-NONE",
+          "evidence": {
+            "status": "not_triggered",
+            "class_name": "Car",
+            "peer_lots": 5,
+            "peer_median": 0.09124023065567022,
+            "peer_delta": 0.02364873399734513
+          }
+        },
+        "batch_rule_size": {
+          "flag": false,
+          "type": "L-NONE",
+          "evidence": {
+            "status": "not_triggered",
+            "class_name": "Car",
+            "peer_lots": 5,
+            "edges": {
+              "l": {
+                "reference_delta": 0.08635746606334849,
+                "peer_delta": 0.004777188922893139,
+                "peer_median": 4.0191,
+                "triggered": false
+              },
+              "w": {
+                "reference_delta": 0.040000000000000036,
+                "peer_delta": 0.0050095007773363065,
+                "peer_median": 1.7367,
+                "triggered": false
+              },
+              "h": {
+                "reference_delta": 0.03987096774193555,
+                "peer_delta": 0.004914579920430762,
+                "peer_median": 1.4955500000000002,
+                "triggered": false
+              }
+            }
+          }
+        },
+        "batch_rule_yaw": {
+          "flag": false,
+          "type": "L-NONE",
+          "evidence": {
+            "status": "insufficient_evidence",
+            "class_name": "Cyclist",
+            "peer_lots": 2,
+            "peer_median": 0.250402576489533,
+            "peer_delta": null,
+            "camera_reviews_required": 2
+          }
+        },
+        "batch_rule_centroid": {
+          "flag": false,
+          "type": "L-NONE",
+          "evidence": {
+            "status": "not_triggered",
+            "class_name": "Car",
+            "peer_lots": 5,
+            "peer_median": 0.26354379239668935,
+            "peer_delta": -0.09953879259342371,
+            "limitation": "Occlusion can bias the visible point centroid"
+          }
+        }
+      },
+      "range_m": 50.0,
+      "screening_only": true,
+      "minimum_boxes": 20,
+      "minimum_frames": 3,
+      "median_base_car": -1.6269
+    }
+  },
+  {
+    "lot": "lo2",
+    "flag": false,
+    "type": "L-NONE",
+    "evidence": {
+      "class_stats": {
+        "Car": {
+          "n": 61,
+          "frames": 6,
+          "eligible": true,
+          "median_dimensions": {
+            "l": 4.3863,
+            "w": 1.8267,
+            "h": 1.559
+          },
+          "outside_rate_by_edge": {
+            "l": 0.03278688524590164,
+            "w": 0.3114754098360656,
+            "h": 0.21311475409836064
+          },
+          "inside_table_rate": 0.5081967213114754,
+          "median_base": -1.75265,
+          "reference_base": -1.74,
+          "ground": {
+            "n": 55,
+            "frames": 6,
+            "eligible": true,
+            "median_offset": 0.07913370018005361,
+            "same_sign_rate": 0.03636363636363636
+          },
+          "centroid": {
+            "n": 53,
+            "frames": 6,
+            "eligible": true,
+            "median_vector": [
+              -0.5538512022018431,
+              -0.10407229003906338
+            ],
+            "norm": 0.5635443156792568,
+            "aligned_rate": 0.5094339622641509
+          },
+          "yaw": {
+            "n": 0,
+            "frames": 0,
+            "eligible": false,
+            "opposed_rate": null
+          },
+          "median_points": 94.0,
+          "box_flags": {
+            "E1": {
+              "count": null,
+              "total": 61,
+              "rate": null,
+              "implemented": false
+            },
+            "E2": {
+              "count": 7,
+              "total": 61,
+              "rate": 0.11475409836065574,
+              "implemented": true
+            },
+            "E3": {
+              "count": 1,
+              "total": 61,
+              "rate": 0.01639344262295082,
+              "implemented": true
+            },
+            "E4": {
+              "count": null,
+              "total": 61,
+              "rate": null,
+              "implemented": false
+            },
+            "E5": {
+              "count": null,
+              "total": 61,
+              "rate": null,
+              "implemented": false
+            },
+            "E6": {
+              "count": 0,
+              "total": 61,
+              "rate": 0.0,
+              "implemented": true
+            },
+            "E7": {
+              "count": null,
+              "total": 61,
+              "rate": null,
+              "implemented": false
+            },
+            "E8": {
+              "count": null,
+              "total": 61,
+              "rate": null,
+              "implemented": false
+            }
+          }
+        },
+        "Truck": {
+          "n": 8,
+          "frames": 5,
+          "eligible": false,
+          "median_dimensions": {
+            "l": 4.81115,
+            "w": 1.9291,
+            "h": 1.9567999999999999
+          },
+          "outside_rate_by_edge": {
+            "l": 0.0,
+            "w": 0.0,
+            "h": 0.0
+          },
+          "inside_table_rate": 1.0,
+          "median_base": -1.6654749999999998,
+          "reference_base": -1.65,
+          "ground": {
+            "n": 6,
+            "frames": 4,
+            "eligible": false,
+            "median_offset": -0.08030852108001718,
+            "same_sign_rate": 0.16666666666666666
+          },
+          "centroid": {
+            "n": 8,
+            "frames": 5,
+            "eligible": false,
+            "median_vector": [
+              -0.07930177693367008,
+              0.20748667421340972
+            ],
+            "norm": 0.22212494637248464,
+            "aligned_rate": 0.5
+          },
+          "yaw": {
+            "n": 0,
+            "frames": 0,
+            "eligible": false,
+            "opposed_rate": null
+          },
+          "median_points": 402.5,
+          "box_flags": {
+            "E1": {
+              "count": null,
+              "total": 8,
+              "rate": null,
+              "implemented": false
+            },
+            "E2": {
+              "count": 1,
+              "total": 8,
+              "rate": 0.125,
+              "implemented": true
+            },
+            "E3": {
+              "count": 0,
+              "total": 8,
+              "rate": 0.0,
+              "implemented": true
+            },
+            "E4": {
+              "count": null,
+              "total": 8,
+              "rate": null,
+              "implemented": false
+            },
+            "E5": {
+              "count": null,
+              "total": 8,
+              "rate": null,
+              "implemented": false
+            },
+            "E6": {
+              "count": 0,
+              "total": 8,
+              "rate": 0.0,
+              "implemented": true
+            },
+            "E7": {
+              "count": null,
+              "total": 8,
+              "rate": null,
+              "implemented": false
+            },
+            "E8": {
+              "count": null,
+              "total": 8,
+              "rate": null,
+              "implemented": false
+            }
+          }
+        },
+        "Bus": {
+          "n": 2,
+          "frames": 2,
+          "eligible": false,
+          "median_dimensions": {
+            "l": 9.35635,
+            "w": 2.9343,
+            "h": 3.0391000000000004
+          },
+          "outside_rate_by_edge": {
+            "l": 0.5,
+            "w": 0.0,
+            "h": 0.0
+          },
+          "inside_table_rate": 0.5,
+          "median_base": -1.3993000000000002,
+          "reference_base": -1.73,
+          "ground": {
+            "n": 2,
+            "frames": 2,
+            "eligible": false,
+            "median_offset": 0.1329791337966918,
+            "same_sign_rate": 0.0
+          },
+          "centroid": {
+            "n": 2,
+            "frames": 2,
+            "eligible": false,
+            "median_vector": [
+              2.3395579666137705,
+              0.5842301742553708
+            ],
+            "norm": 2.4114013302759085,
+            "aligned_rate": 0.5
+          },
+          "yaw": {
+            "n": 0,
+            "frames": 0,
+            "eligible": false,
+            "opposed_rate": null
+          },
+          "median_points": 364.5,
+          "box_flags": {
+            "E1": {
+              "count": null,
+              "total": 2,
+              "rate": null,
+              "implemented": false
+            },
+            "E2": {
+              "count": 0,
+              "total": 2,
+              "rate": 0.0,
+              "implemented": true
+            },
+            "E3": {
+              "count": 1,
+              "total": 2,
+              "rate": 0.5,
+              "implemented": true
+            },
+            "E4": {
+              "count": null,
+              "total": 2,
+              "rate": null,
+              "implemented": false
+            },
+            "E5": {
+              "count": null,
+              "total": 2,
+              "rate": null,
+              "implemented": false
+            },
+            "E6": {
+              "count": 0,
+              "total": 2,
+              "rate": 0.0,
+              "implemented": true
+            },
+            "E7": {
+              "count": null,
+              "total": 2,
+              "rate": null,
+              "implemented": false
+            },
+            "E8": {
+              "count": null,
+              "total": 2,
+              "rate": null,
+              "implemented": false
+            }
+          }
+        },
+        "Cyclist": {
+          "n": 30,
+          "frames": 6,
+          "eligible": true,
+          "median_dimensions": {
+            "l": 1.94675,
+            "w": 0.7827999999999999,
+            "h": 1.47595
+          },
+          "outside_rate_by_edge": {
+            "l": 0.2,
+            "w": 0.0,
+            "h": 0.3333333333333333
+          },
+          "inside_table_rate": 0.5333333333333333,
+          "median_base": -1.4419749999999998,
+          "reference_base": -1.56,
+          "ground": {
+            "n": 28,
+            "frames": 6,
+            "eligible": true,
+            "median_offset": 0.11612130718231206,
+            "same_sign_rate": 0.17857142857142858
+          },
+          "centroid": {
+            "n": 25,
+            "frames": 6,
+            "eligible": true,
+            "median_vector": [
+              -0.10411260070800843,
+              0.02333052673339786
+            ],
+            "norm": 0.10669464421348894,
+            "aligned_rate": 0.24
+          },
+          "yaw": {
+            "n": 3,
+            "frames": 3,
+            "eligible": false,
+            "opposed_rate": 0.0
+          },
+          "median_points": 47.5,
+          "box_flags": {
+            "E1": {
+              "count": null,
+              "total": 30,
+              "rate": null,
+              "implemented": false
+            },
+            "E2": {
+              "count": 5,
+              "total": 30,
+              "rate": 0.16666666666666666,
+              "implemented": true
+            },
+            "E3": {
+              "count": 8,
+              "total": 30,
+              "rate": 0.26666666666666666,
+              "implemented": true
+            },
+            "E4": {
+              "count": null,
+              "total": 30,
+              "rate": null,
+              "implemented": false
+            },
+            "E5": {
+              "count": null,
+              "total": 30,
+              "rate": null,
+              "implemented": false
+            },
+            "E6": {
+              "count": 0,
+              "total": 30,
+              "rate": 0.0,
+              "implemented": true
+            },
+            "E7": {
+              "count": null,
+              "total": 30,
+              "rate": null,
+              "implemented": false
+            },
+            "E8": {
+              "count": null,
+              "total": 30,
+              "rate": null,
+              "implemented": false
+            }
+          }
+        },
+        "Pedestrian": {
+          "n": 13,
+          "frames": 5,
+          "eligible": false,
+          "median_dimensions": {
+            "l": 0.7198,
+            "w": 0.7028,
+            "h": 1.6652
+          },
+          "outside_rate_by_edge": {
+            "l": 0.0,
+            "w": 0.0,
+            "h": 0.0
+          },
+          "inside_table_rate": 1.0,
+          "median_base": -1.4068,
+          "reference_base": -1.46,
+          "ground": {
+            "n": 13,
+            "frames": 5,
+            "eligible": false,
+            "median_offset": 0.16861745872497558,
+            "same_sign_rate": 0.15384615384615385
+          },
+          "centroid": {
+            "n": 8,
+            "frames": 5,
+            "eligible": false,
+            "median_vector": [
+              -0.0049574844360353865,
+              0.011611492919922028
+            ],
+            "norm": 0.012625506713115815,
+            "aligned_rate": 0.0
+          },
+          "yaw": {
+            "n": 0,
+            "frames": 0,
+            "eligible": false,
+            "opposed_rate": null
+          },
+          "median_points": 22.0,
+          "box_flags": {
+            "E1": {
+              "count": null,
+              "total": 13,
+              "rate": null,
+              "implemented": false
+            },
+            "E2": {
+              "count": 2,
+              "total": 13,
+              "rate": 0.15384615384615385,
+              "implemented": true
+            },
+            "E3": {
+              "count": 0,
+              "total": 13,
+              "rate": 0.0,
+              "implemented": true
+            },
+            "E4": {
+              "count": null,
+              "total": 13,
+              "rate": null,
+              "implemented": false
+            },
+            "E5": {
+              "count": null,
+              "total": 13,
+              "rate": null,
+              "implemented": false
+            },
+            "E6": {
+              "count": 1,
+              "total": 13,
+              "rate": 0.07692307692307693,
+              "implemented": true
+            },
+            "E7": {
+              "count": null,
+              "total": 13,
+              "rate": null,
+              "implemented": false
+            },
+            "E8": {
+              "count": null,
+              "total": 13,
+              "rate": null,
+              "implemented": false
+            }
+          }
+        }
+      },
+      "rules": {
+        "batch_rule_base": {
+          "flag": false,
+          "type": "L-NONE",
+          "evidence": {
+            "status": "not_triggered",
+            "class_name": "Car",
+            "peer_lots": 5,
+            "peer_median": 0.09124023065567022,
+            "peer_delta": 0.012106530475616606
+          }
+        },
+        "batch_rule_size": {
+          "flag": false,
+          "type": "L-NONE",
+          "evidence": {
+            "status": "not_triggered",
+            "class_name": "Car",
+            "peer_lots": 5,
+            "edges": {
+              "l": {
+                "reference_delta": 0.007624434389140178,
+                "peer_delta": 0.09136373815033227,
+                "peer_median": 4.0191,
+                "triggered": false
+              },
+              "w": {
+                "reference_delta": 0.014833333333333254,
+                "peer_delta": 0.05711805555555549,
+                "peer_median": 1.728,
+                "triggered": false
+              },
+              "h": {
+                "reference_delta": 0.005806451612903052,
+                "peer_delta": 0.04256528571906237,
+                "peer_median": 1.49535,
+                "triggered": false
+              }
+            }
+          }
+        },
+        "batch_rule_yaw": {
+          "flag": false,
+          "type": "L-NONE",
+          "evidence": {
+            "status": "insufficient_evidence",
+            "class_name": "Cyclist",
+            "peer_lots": 3,
+            "peer_median": 0.2571428571428571,
+            "peer_delta": null,
+            "camera_reviews_required": 2
+          }
+        },
+        "batch_rule_centroid": {
+          "flag": false,
+          "type": "L-NONE",
+          "evidence": {
+            "status": "not_triggered",
+            "class_name": "Car",
+            "peer_lots": 5,
+            "peer_median": 0.16400499980326563,
+            "peer_delta": 0.3995393158759911,
+            "limitation": "Occlusion can bias the visible point centroid"
+          }
+        }
+      },
+      "range_m": 50.0,
+      "screening_only": true,
+      "minimum_boxes": 20,
+      "minimum_frames": 3,
+      "median_base_car": -1.75265
+    }
+  },
+  {
+    "lot": "lo3",
+    "flag": false,
+    "type": "L-NONE",
+    "evidence": {
+      "class_stats": {
+        "Car": {
+          "n": 138,
+          "frames": 6,
+          "eligible": true,
+          "median_dimensions": {
+            "l": 4.0191,
+            "w": 1.7367,
+            "h": 1.49535
+          },
+          "outside_rate_by_edge": {
+            "l": 0.17391304347826086,
+            "w": 0.32608695652173914,
+            "h": 0.050724637681159424
+          },
+          "inside_table_rate": 0.6086956521739131,
+          "median_base": -1.71925,
+          "reference_base": -1.74,
+          "ground": {
+            "n": 130,
+            "frames": 6,
+            "eligible": true,
+            "median_offset": 0.04915732269287121,
+            "same_sign_rate": 0.12307692307692308
+          },
+          "centroid": {
+            "n": 116,
+            "frames": 6,
+            "eligible": true,
+            "median_vector": [
+              -0.08783477020263675,
+              -0.021742903856931475
+            ],
+            "norm": 0.09048591450983832,
+            "aligned_rate": 0.43103448275862066
+          },
+          "yaw": {
+            "n": 0,
+            "frames": 0,
+            "eligible": false,
+            "opposed_rate": null
+          },
+          "median_points": 84.5,
+          "box_flags": {
+            "E1": {
+              "count": null,
+              "total": 138,
+              "rate": null,
+              "implemented": false
+            },
+            "E2": {
+              "count": 30,
+              "total": 138,
+              "rate": 0.21739130434782608,
+              "implemented": true
+            },
+            "E3": {
+              "count": 1,
+              "total": 138,
+              "rate": 0.007246376811594203,
+              "implemented": true
+            },
+            "E4": {
+              "count": null,
+              "total": 138,
+              "rate": null,
+              "implemented": false
+            },
+            "E5": {
+              "count": null,
+              "total": 138,
+              "rate": null,
+              "implemented": false
+            },
+            "E6": {
+              "count": 4,
+              "total": 138,
+              "rate": 0.028985507246376812,
+              "implemented": true
+            },
+            "E7": {
+              "count": null,
+              "total": 138,
+              "rate": null,
+              "implemented": false
+            },
+            "E8": {
+              "count": null,
+              "total": 138,
+              "rate": null,
+              "implemented": false
+            }
+          }
+        },
+        "Cyclist": {
+          "n": 38,
+          "frames": 6,
+          "eligible": true,
+          "median_dimensions": {
+            "l": 1.88785,
+            "w": 0.7099500000000001,
+            "h": 1.7414999999999998
+          },
+          "outside_rate_by_edge": {
+            "l": 0.0,
+            "w": 0.02631578947368421,
+            "h": 0.0
+          },
+          "inside_table_rate": 0.9736842105263158,
+          "median_base": -1.54595,
+          "reference_base": -1.56,
+          "ground": {
+            "n": 37,
+            "frames": 6,
+            "eligible": true,
+            "median_offset": 0.064513627243042,
+            "same_sign_rate": 0.2972972972972973
+          },
+          "centroid": {
+            "n": 37,
+            "frames": 6,
+            "eligible": true,
+            "median_vector": [
+              0.02002420806884775,
+              -0.0028564239501953637
+            ],
+            "norm": 0.020226914410452154,
+            "aligned_rate": 0.0
+          },
+          "yaw": {
+            "n": 17,
+            "frames": 6,
+            "eligible": false,
+            "opposed_rate": 0.4117647058823529
+          },
+          "median_points": 72.0,
+          "box_flags": {
+            "E1": {
+              "count": null,
+              "total": 38,
+              "rate": null,
+              "implemented": false
+            },
+            "E2": {
+              "count": 15,
+              "total": 38,
+              "rate": 0.39473684210526316,
+              "implemented": true
+            },
+            "E3": {
+              "count": 0,
+              "total": 38,
+              "rate": 0.0,
+              "implemented": true
+            },
+            "E4": {
+              "count": null,
+              "total": 38,
+              "rate": null,
+              "implemented": false
+            },
+            "E5": {
+              "count": null,
+              "total": 38,
+              "rate": null,
+              "implemented": false
+            },
+            "E6": {
+              "count": 0,
+              "total": 38,
+              "rate": 0.0,
+              "implemented": true
+            },
+            "E7": {
+              "count": null,
+              "total": 38,
+              "rate": null,
+              "implemented": false
+            },
+            "E8": {
+              "count": null,
+              "total": 38,
+              "rate": null,
+              "implemented": false
+            }
+          }
+        },
+        "Pedestrian": {
+          "n": 7,
+          "frames": 4,
+          "eligible": false,
+          "median_dimensions": {
+            "l": 0.879,
+            "w": 0.7803,
+            "h": 1.7832
+          },
+          "outside_rate_by_edge": {
+            "l": 0.2857142857142857,
+            "w": 0.0,
+            "h": 0.0
+          },
+          "inside_table_rate": 0.7142857142857143,
+          "median_base": -1.7304,
+          "reference_base": -1.46,
+          "ground": {
+            "n": 7,
+            "frames": 4,
+            "eligible": false,
+            "median_offset": 0.004827409362793134,
+            "same_sign_rate": 0.0
+          },
+          "centroid": {
+            "n": 4,
+            "frames": 4,
+            "eligible": false,
+            "median_vector": [
+              -0.012562176895141608,
+              0.012795333862305469
+            ],
+            "norm": 0.017931225752655357,
+            "aligned_rate": 0.0
+          },
+          "yaw": {
+            "n": 0,
+            "frames": 0,
+            "eligible": false,
+            "opposed_rate": null
+          },
+          "median_points": 21.0,
+          "box_flags": {
+            "E1": {
+              "count": null,
+              "total": 7,
+              "rate": null,
+              "implemented": false
+            },
+            "E2": {
+              "count": 2,
+              "total": 7,
+              "rate": 0.2857142857142857,
+              "implemented": true
+            },
+            "E3": {
+              "count": 1,
+              "total": 7,
+              "rate": 0.14285714285714285,
+              "implemented": true
+            },
+            "E4": {
+              "count": null,
+              "total": 7,
+              "rate": null,
+              "implemented": false
+            },
+            "E5": {
+              "count": null,
+              "total": 7,
+              "rate": null,
+              "implemented": false
+            },
+            "E6": {
+              "count": 0,
+              "total": 7,
+              "rate": 0.0,
+              "implemented": true
+            },
+            "E7": {
+              "count": null,
+              "total": 7,
+              "rate": null,
+              "implemented": false
+            },
+            "E8": {
+              "count": null,
+              "total": 7,
+              "rate": null,
+              "implemented": false
+            }
+          }
+        }
+      },
+      "rules": {
+        "batch_rule_base": {
+          "flag": false,
+          "type": "L-NONE",
+          "evidence": {
+            "status": "not_triggered",
+            "class_name": "Car",
+            "peer_lots": 5,
+            "peer_median": 0.09124023065567022,
+            "peer_delta": 0.04208290796279901
+          }
+        },
+        "batch_rule_size": {
+          "flag": false,
+          "type": "L-NONE",
+          "evidence": {
+            "status": "not_triggered",
+            "class_name": "Car",
+            "peer_lots": 5,
+            "edges": {
+              "l": {
+                "reference_delta": 0.09070135746606334,
+                "peer_delta": 0.004754475893321342,
+                "peer_median": 4.0383,
+                "triggered": false
+              },
+              "w": {
+                "reference_delta": 0.03516666666666679,
+                "peer_delta": 0.005034722222222232,
+                "peer_median": 1.728,
+                "triggered": false
+              },
+              "h": {
+                "reference_delta": 0.03525806451612912,
+                "peer_delta": 0.00013373006586214764,
+                "peer_median": 1.4955500000000002,
+                "triggered": false
+              }
+            }
+          }
+        },
+        "batch_rule_yaw": {
+          "flag": false,
+          "type": "L-NONE",
+          "evidence": {
+            "status": "insufficient_evidence",
+            "class_name": "Cyclist",
+            "peer_lots": 3,
+            "peer_median": 0.2571428571428571,
+            "peer_delta": null,
+            "camera_reviews_required": 2
+          }
+        },
+        "batch_rule_centroid": {
+          "flag": false,
+          "type": "L-NONE",
+          "evidence": {
+            "status": "not_triggered",
+            "class_name": "Car",
+            "peer_lots": 5,
+            "peer_median": 0.26354379239668935,
+            "peer_delta": -0.173057877886851,
+            "limitation": "Occlusion can bias the visible point centroid"
+          }
+        }
+      },
+      "range_m": 50.0,
+      "screening_only": true,
+      "minimum_boxes": 20,
+      "minimum_frames": 3,
+      "median_base_car": -1.71925
+    }
+  },
+  {
+    "lot": "lo4",
+    "flag": true,
+    "type": "L-SIZE",
+    "evidence": {
+      "class_stats": {
+        "Car": {
+          "n": 135,
+          "frames": 6,
+          "eligible": true,
+          "median_dimensions": {
+            "l": 3.5398,
+            "w": 1.4863,
+            "h": 1.2741
+          },
+          "outside_rate_by_edge": {
+            "l": 0.7925925925925926,
+            "w": 1.0,
+            "h": 0.9333333333333333
+          },
+          "inside_table_rate": 0.0,
+          "median_base": -1.6988499999999997,
+          "reference_base": -1.74,
+          "ground": {
+            "n": 128,
+            "frames": 6,
+            "eligible": true,
+            "median_offset": 0.09124023065567022,
+            "same_sign_rate": 0.203125
+          },
+          "centroid": {
+            "n": 107,
+            "frames": 6,
+            "eligible": true,
+            "median_vector": [
+              -0.2402417182922365,
+              -0.108347807097435
+            ],
+            "norm": 0.26354379239668935,
+            "aligned_rate": 0.4766355140186916
+          },
+          "yaw": {
+            "n": 0,
+            "frames": 0,
+            "eligible": false,
+            "opposed_rate": null
+          },
+          "median_points": 46.0,
+          "box_flags": {
+            "E1": {
+              "count": null,
+              "total": 135,
+              "rate": null,
+              "implemented": false
+            },
+            "E2": {
+              "count": 36,
+              "total": 135,
+              "rate": 0.26666666666666666,
+              "implemented": true
+            },
+            "E3": {
+              "count": 48,
+              "total": 135,
+              "rate": 0.35555555555555557,
+              "implemented": true
+            },
+            "E4": {
+              "count": null,
+              "total": 135,
+              "rate": null,
+              "implemented": false
+            },
+            "E5": {
+              "count": null,
+              "total": 135,
+              "rate": null,
+              "implemented": false
+            },
+            "E6": {
+              "count": 9,
+              "total": 135,
+              "rate": 0.06666666666666667,
+              "implemented": true
+            },
+            "E7": {
+              "count": null,
+              "total": 135,
+              "rate": null,
+              "implemented": false
+            },
+            "E8": {
+              "count": null,
+              "total": 135,
+              "rate": null,
+              "implemented": false
+            }
+          }
+        },
+        "Cyclist": {
+          "n": 30,
+          "frames": 6,
+          "eligible": true,
+          "median_dimensions": {
+            "l": 1.9013,
+            "w": 0.6845,
+            "h": 1.7688000000000001
+          },
+          "outside_rate_by_edge": {
+            "l": 0.0,
+            "w": 0.03333333333333333,
+            "h": 0.0
+          },
+          "inside_table_rate": 0.9666666666666667,
+          "median_base": -1.1388500000000001,
+          "reference_base": -1.56,
+          "ground": {
+            "n": 30,
+            "frames": 6,
+            "eligible": true,
+            "median_offset": 0.212536392402649,
+            "same_sign_rate": 0.43333333333333335
+          },
+          "centroid": {
+            "n": 29,
+            "frames": 6,
+            "eligible": true,
+            "median_vector": [
+              -0.01653345890045177,
+              0.04682260742187516
+            ],
+            "norm": 0.049655934479133176,
+            "aligned_rate": 0.034482758620689655
+          },
+          "yaw": {
+            "n": 15,
+            "frames": 4,
+            "eligible": false,
+            "opposed_rate": 0.2
+          },
+          "median_points": 75.0,
+          "box_flags": {
+            "E1": {
+              "count": null,
+              "total": 30,
+              "rate": null,
+              "implemented": false
+            },
+            "E2": {
+              "count": 14,
+              "total": 30,
+              "rate": 0.4666666666666667,
+              "implemented": true
+            },
+            "E3": {
+              "count": 0,
+              "total": 30,
+              "rate": 0.0,
+              "implemented": true
+            },
+            "E4": {
+              "count": null,
+              "total": 30,
+              "rate": null,
+              "implemented": false
+            },
+            "E5": {
+              "count": null,
+              "total": 30,
+              "rate": null,
+              "implemented": false
+            },
+            "E6": {
+              "count": 0,
+              "total": 30,
+              "rate": 0.0,
+              "implemented": true
+            },
+            "E7": {
+              "count": null,
+              "total": 30,
+              "rate": null,
+              "implemented": false
+            },
+            "E8": {
+              "count": null,
+              "total": 30,
+              "rate": null,
+              "implemented": false
+            }
+          }
+        },
+        "Pedestrian": {
+          "n": 5,
+          "frames": 4,
+          "eligible": false,
+          "median_dimensions": {
+            "l": 0.8408,
+            "w": 0.7574,
+            "h": 1.7433
+          },
+          "outside_rate_by_edge": {
+            "l": 0.4,
+            "w": 0.0,
+            "h": 0.0
+          },
+          "inside_table_rate": 0.6,
+          "median_base": -1.5667,
+          "reference_base": -1.46,
+          "ground": {
+            "n": 5,
+            "frames": 4,
+            "eligible": false,
+            "median_offset": 0.01925168590545656,
+            "same_sign_rate": 0.2
+          },
+          "centroid": {
+            "n": 2,
+            "frames": 1,
+            "eligible": false,
+            "median_vector": [
+              -0.11376466255187967,
+              -0.11080984039306685
+            ],
+            "norm": 0.15881189871505222,
+            "aligned_rate": 0.0
+          },
+          "yaw": {
+            "n": 0,
+            "frames": 0,
+            "eligible": false,
+            "opposed_rate": null
+          },
+          "median_points": 17.0,
+          "box_flags": {
+            "E1": {
+              "count": null,
+              "total": 5,
+              "rate": null,
+              "implemented": false
+            },
+            "E2": {
+              "count": 2,
+              "total": 5,
+              "rate": 0.4,
+              "implemented": true
+            },
+            "E3": {
+              "count": 1,
+              "total": 5,
+              "rate": 0.2,
+              "implemented": true
+            },
+            "E4": {
+              "count": null,
+              "total": 5,
+              "rate": null,
+              "implemented": false
+            },
+            "E5": {
+              "count": null,
+              "total": 5,
+              "rate": null,
+              "implemented": false
+            },
+            "E6": {
+              "count": 0,
+              "total": 5,
+              "rate": 0.0,
+              "implemented": true
+            },
+            "E7": {
+              "count": null,
+              "total": 5,
+              "rate": null,
+              "implemented": false
+            },
+            "E8": {
+              "count": null,
+              "total": 5,
+              "rate": null,
+              "implemented": false
+            }
+          }
+        }
+      },
+      "rules": {
+        "batch_rule_base": {
+          "flag": false,
+          "type": "L-NONE",
+          "evidence": {
+            "status": "not_triggered",
+            "class_name": "Car",
+            "peer_lots": 5,
+            "peer_median": 0.07913370018005361,
+            "peer_delta": 0.012106530475616606
+          }
+        },
+        "batch_rule_size": {
+          "flag": true,
+          "type": "L-SIZE",
+          "evidence": {
+            "status": "candidate_needs_review",
+            "class_name": "Car",
+            "peer_lots": 5,
+            "edges": {
+              "l": {
+                "reference_delta": 0.19914027149321267,
+                "peer_delta": 0.1234430329594135,
+                "peer_median": 4.0383,
+                "triggered": true
+              },
+              "w": {
+                "reference_delta": 0.17427777777777786,
+                "peer_delta": 0.14418149363735822,
+                "peer_median": 1.7367,
+                "triggered": true
+              },
+              "h": {
+                "reference_delta": 0.17800000000000005,
+                "peer_delta": 0.14807261542576322,
+                "peer_median": 1.4955500000000002,
+                "triggered": true
+              }
+            }
+          }
+        },
+        "batch_rule_yaw": {
+          "flag": false,
+          "type": "L-NONE",
+          "evidence": {
+            "status": "insufficient_evidence",
+            "class_name": "Cyclist",
+            "peer_lots": 3,
+            "peer_median": 0.2571428571428571,
+            "peer_delta": null,
+            "camera_reviews_required": 2
+          }
+        },
+        "batch_rule_centroid": {
+          "flag": false,
+          "type": "L-NONE",
+          "evidence": {
+            "status": "not_triggered",
+            "class_name": "Car",
+            "peer_lots": 5,
+            "peer_median": 0.16400499980326563,
+            "peer_delta": 0.09953879259342371,
+            "limitation": "Occlusion can bias the visible point centroid"
+          }
+        }
+      },
+      "range_m": 50.0,
+      "screening_only": true,
+      "minimum_boxes": 20,
+      "minimum_frames": 3,
+      "median_base_car": -1.6988499999999997
+    },
+    "rule": "batch_rule_size"
+  },
+  {
+    "lot": "lo5",
+    "flag": false,
+    "type": "L-NONE",
+    "evidence": {
+      "class_stats": {
+        "Car": {
+          "n": 123,
+          "frames": 6,
+          "eligible": true,
+          "median_dimensions": {
+            "l": 4.1162,
+            "w": 1.741,
+            "h": 1.5037
+          },
+          "outside_rate_by_edge": {
+            "l": 0.14634146341463414,
+            "w": 0.2682926829268293,
+            "h": 0.032520325203252036
+          },
+          "inside_table_rate": 0.6910569105691057,
+          "median_base": -1.6196,
+          "reference_base": -1.74,
+          "ground": {
+            "n": 114,
+            "frames": 6,
+            "eligible": true,
+            "median_offset": 0.1432956600189208,
+            "same_sign_rate": 0.21052631578947367
+          },
+          "centroid": {
+            "n": 99,
+            "frames": 6,
+            "eligible": true,
+            "median_vector": [
+              -0.03259155426025373,
+              -0.030139883422851454
+            ],
+            "norm": 0.04439168820671432,
+            "aligned_rate": 0.47474747474747475
+          },
+          "yaw": {
+            "n": 0,
+            "frames": 0,
+            "eligible": false,
+            "opposed_rate": null
+          },
+          "median_points": 87.0,
+          "box_flags": {
+            "E1": {
+              "count": null,
+              "total": 123,
+              "rate": null,
+              "implemented": false
+            },
+            "E2": {
+              "count": 36,
+              "total": 123,
+              "rate": 0.2926829268292683,
+              "implemented": true
+            },
+            "E3": {
+              "count": 0,
+              "total": 123,
+              "rate": 0.0,
+              "implemented": true
+            },
+            "E4": {
+              "count": null,
+              "total": 123,
+              "rate": null,
+              "implemented": false
+            },
+            "E5": {
+              "count": null,
+              "total": 123,
+              "rate": null,
+              "implemented": false
+            },
+            "E6": {
+              "count": 10,
+              "total": 123,
+              "rate": 0.08130081300813008,
+              "implemented": true
+            },
+            "E7": {
+              "count": null,
+              "total": 123,
+              "rate": null,
+              "implemented": false
+            },
+            "E8": {
+              "count": null,
+              "total": 123,
+              "rate": null,
+              "implemented": false
+            }
+          }
+        },
+        "Cyclist": {
+          "n": 49,
+          "frames": 6,
+          "eligible": true,
+          "median_dimensions": {
+            "l": 1.886,
+            "w": 0.6978,
+            "h": 1.7609
+          },
+          "outside_rate_by_edge": {
+            "l": 0.02040816326530612,
+            "w": 0.04081632653061224,
+            "h": 0.0
+          },
+          "inside_table_rate": 0.9387755102040817,
+          "median_base": -1.5827499999999999,
+          "reference_base": -1.56,
+          "ground": {
+            "n": 49,
+            "frames": 6,
+            "eligible": true,
+            "median_offset": 0.026459508895873896,
+            "same_sign_rate": 0.1836734693877551
+          },
+          "centroid": {
+            "n": 47,
+            "frames": 6,
+            "eligible": true,
+            "median_vector": [
+              0.007063504028320011,
+              0.015289089965818903
+            ],
+            "norm": 0.016841893039115208,
+            "aligned_rate": 0.06382978723404255
+          },
+          "yaw": {
+            "n": 23,
+            "frames": 5,
+            "eligible": true,
+            "opposed_rate": 0.13043478260869565
+          },
+          "median_points": 65.0,
+          "box_flags": {
+            "E1": {
+              "count": null,
+              "total": 49,
+              "rate": null,
+              "implemented": false
+            },
+            "E2": {
+              "count": 18,
+              "total": 49,
+              "rate": 0.3673469387755102,
+              "implemented": true
+            },
+            "E3": {
+              "count": 0,
+              "total": 49,
+              "rate": 0.0,
+              "implemented": true
+            },
+            "E4": {
+              "count": null,
+              "total": 49,
+              "rate": null,
+              "implemented": false
+            },
+            "E5": {
+              "count": null,
+              "total": 49,
+              "rate": null,
+              "implemented": false
+            },
+            "E6": {
+              "count": 0,
+              "total": 49,
+              "rate": 0.0,
+              "implemented": true
+            },
+            "E7": {
+              "count": null,
+              "total": 49,
+              "rate": null,
+              "implemented": false
+            },
+            "E8": {
+              "count": null,
+              "total": 49,
+              "rate": null,
+              "implemented": false
+            }
+          }
+        },
+        "Pedestrian": {
+          "n": 10,
+          "frames": 5,
+          "eligible": false,
+          "median_dimensions": {
+            "l": 0.98245,
+            "w": 0.7165,
+            "h": 1.758
+          },
+          "outside_rate_by_edge": {
+            "l": 0.8,
+            "w": 0.0,
+            "h": 0.0
+          },
+          "inside_table_rate": 0.2,
+          "median_base": -1.33325,
+          "reference_base": -1.46,
+          "ground": {
+            "n": 10,
+            "frames": 5,
+            "eligible": false,
+            "median_offset": 0.49401978864669793,
+            "same_sign_rate": 0.6
+          },
+          "centroid": {
+            "n": 7,
+            "frames": 4,
+            "eligible": false,
+            "median_vector": [
+              -0.05571233215331972,
+              -0.0053894317626959065
+            ],
+            "norm": 0.055972403277745525,
+            "aligned_rate": 0.0
+          },
+          "yaw": {
+            "n": 0,
+            "frames": 0,
+            "eligible": false,
+            "opposed_rate": null
+          },
+          "median_points": 31.5,
+          "box_flags": {
+            "E1": {
+              "count": null,
+              "total": 10,
+              "rate": null,
+              "implemented": false
+            },
+            "E2": {
+              "count": 7,
+              "total": 10,
+              "rate": 0.7,
+              "implemented": true
+            },
+            "E3": {
+              "count": 3,
+              "total": 10,
+              "rate": 0.3,
+              "implemented": true
+            },
+            "E4": {
+              "count": null,
+              "total": 10,
+              "rate": null,
+              "implemented": false
+            },
+            "E5": {
+              "count": null,
+              "total": 10,
+              "rate": null,
+              "implemented": false
+            },
+            "E6": {
+              "count": 0,
+              "total": 10,
+              "rate": 0.0,
+              "implemented": true
+            },
+            "E7": {
+              "count": null,
+              "total": 10,
+              "rate": null,
+              "implemented": false
+            },
+            "E8": {
+              "count": null,
+              "total": 10,
+              "rate": null,
+              "implemented": false
+            }
+          }
+        }
+      },
+      "rules": {
+        "batch_rule_base": {
+          "flag": false,
+          "type": "L-NONE",
+          "evidence": {
+            "status": "not_triggered",
+            "class_name": "Car",
+            "peer_lots": 5,
+            "peer_median": 0.07913370018005361,
+            "peer_delta": 0.06416195983886719
+          }
+        },
+        "batch_rule_size": {
+          "flag": false,
+          "type": "L-NONE",
+          "evidence": {
+            "status": "not_triggered",
+            "class_name": "Car",
+            "peer_lots": 5,
+            "edges": {
+              "l": {
+                "reference_delta": 0.06873303167420808,
+                "peer_delta": 0.02415963772984009,
+                "peer_median": 4.0191,
+                "triggered": false
+              },
+              "w": {
+                "reference_delta": 0.032777777777777795,
+                "peer_delta": 0.00752314814814814,
+                "peer_median": 1.728,
+                "triggered": false
+              },
+              "h": {
+                "reference_delta": 0.02987096774193554,
+                "peer_delta": 0.005583976995352291,
+                "peer_median": 1.49535,
+                "triggered": false
+              }
+            }
+          }
+        },
+        "batch_rule_yaw": {
+          "flag": false,
+          "type": "L-NONE",
+          "evidence": {
+            "status": "insufficient_evidence",
+            "class_name": "Cyclist",
+            "peer_lots": 2,
+            "peer_median": 0.31375661375661373,
+            "peer_delta": null,
+            "camera_reviews_required": 2
+          }
+        },
+        "batch_rule_centroid": {
+          "flag": false,
+          "type": "L-NONE",
+          "evidence": {
+            "status": "not_triggered",
+            "class_name": "Car",
+            "peer_lots": 5,
+            "peer_median": 0.26354379239668935,
+            "peer_delta": -0.21915210418997502,
+            "limitation": "Occlusion can bias the visible point centroid"
+          }
+        }
+      },
+      "range_m": 50.0,
+      "screening_only": true,
+      "minimum_boxes": 20,
+      "minimum_frames": 3,
+      "median_base_car": -1.6196
+    }
+  },
+  {
+    "lot": "lo6",
+    "flag": true,
+    "type": "L-Z",
+    "evidence": {
+      "class_stats": {
+        "Car": {
+          "n": 128,
+          "frames": 6,
+          "eligible": true,
+          "median_dimensions": {
+            "l": 3.99245,
+            "w": 1.7213,
+            "h": 1.4955500000000002
+          },
+          "outside_rate_by_edge": {
+            "l": 0.25,
+            "w": 0.3515625,
+            "h": 0.0859375
+          },
+          "inside_table_rate": 0.53125,
+          "median_base": -1.2297,
+          "reference_base": -1.74,
+          "ground": {
+            "n": 117,
+            "frames": 6,
+            "eligible": true,
+            "median_offset": 0.5178470535278321,
+            "same_sign_rate": 0.7692307692307693
+          },
+          "centroid": {
+            "n": 108,
+            "frames": 6,
+            "eligible": true,
+            "median_vector": [
+              -0.33249421577453586,
+              -0.123489509963989
+            ],
+            "norm": 0.35468586466713015,
+            "aligned_rate": 0.5370370370370371
+          },
+          "yaw": {
+            "n": 0,
+            "frames": 0,
+            "eligible": false,
+            "opposed_rate": null
+          },
+          "median_points": 68.0,
+          "box_flags": {
+            "E1": {
+              "count": null,
+              "total": 128,
+              "rate": null,
+              "implemented": false
+            },
+            "E2": {
+              "count": 91,
+              "total": 128,
+              "rate": 0.7109375,
+              "implemented": true
+            },
+            "E3": {
+              "count": 0,
+              "total": 128,
+              "rate": 0.0,
+              "implemented": true
+            },
+            "E4": {
+              "count": null,
+              "total": 128,
+              "rate": null,
+              "implemented": false
+            },
+            "E5": {
+              "count": null,
+              "total": 128,
+              "rate": null,
+              "implemented": false
+            },
+            "E6": {
+              "count": 8,
+              "total": 128,
+              "rate": 0.0625,
+              "implemented": true
+            },
+            "E7": {
+              "count": null,
+              "total": 128,
+              "rate": null,
+              "implemented": false
+            },
+            "E8": {
+              "count": null,
+              "total": 128,
+              "rate": null,
+              "implemented": false
+            }
+          }
+        },
+        "Cyclist": {
+          "n": 59,
+          "frames": 5,
+          "eligible": true,
+          "median_dimensions": {
+            "l": 1.8653,
+            "w": 0.6647,
+            "h": 1.7488
+          },
+          "outside_rate_by_edge": {
+            "l": 0.03389830508474576,
+            "w": 0.0,
+            "h": 0.0
+          },
+          "inside_table_rate": 0.9661016949152542,
+          "median_base": -0.88985,
+          "reference_base": -1.56,
+          "ground": {
+            "n": 56,
+            "frames": 5,
+            "eligible": true,
+            "median_offset": 0.5546686242103577,
+            "same_sign_rate": 0.7142857142857143
+          },
+          "centroid": {
+            "n": 54,
+            "frames": 5,
+            "eligible": true,
+            "median_vector": [
+              -0.001217803096771497,
+              0.02436880340576142
+            ],
+            "norm": 0.02439921359001465,
+            "aligned_rate": 0.037037037037037035
+          },
+          "yaw": {
+            "n": 27,
+            "frames": 5,
+            "eligible": true,
+            "opposed_rate": 0.37037037037037035
+          },
+          "median_points": 66.0,
+          "box_flags": {
+            "E1": {
+              "count": null,
+              "total": 59,
+              "rate": null,
+              "implemented": false
+            },
+            "E2": {
+              "count": 40,
+              "total": 59,
+              "rate": 0.6779661016949152,
+              "implemented": true
+            },
+            "E3": {
+              "count": 0,
+              "total": 59,
+              "rate": 0.0,
+              "implemented": true
+            },
+            "E4": {
+              "count": null,
+              "total": 59,
+              "rate": null,
+              "implemented": false
+            },
+            "E5": {
+              "count": null,
+              "total": 59,
+              "rate": null,
+              "implemented": false
+            },
+            "E6": {
+              "count": 0,
+              "total": 59,
+              "rate": 0.0,
+              "implemented": true
+            },
+            "E7": {
+              "count": null,
+              "total": 59,
+              "rate": null,
+              "implemented": false
+            },
+            "E8": {
+              "count": null,
+              "total": 59,
+              "rate": null,
+              "implemented": false
+            }
+          }
+        },
+        "Pedestrian": {
+          "n": 5,
+          "frames": 4,
+          "eligible": false,
+          "median_dimensions": {
+            "l": 0.9532,
+            "w": 0.7722,
+            "h": 1.7075
+          },
+          "outside_rate_by_edge": {
+            "l": 0.6,
+            "w": 0.0,
+            "h": 0.0
+          },
+          "inside_table_rate": 0.4,
+          "median_base": -0.8521,
+          "reference_base": -1.46,
+          "ground": {
+            "n": 5,
+            "frames": 4,
+            "eligible": false,
+            "median_offset": 0.8731547676086426,
+            "same_sign_rate": 0.8
+          },
+          "centroid": {
+            "n": 3,
+            "frames": 2,
+            "eligible": false,
+            "median_vector": [
+              -0.13759773559570476,
+              0.051777334594726554
+            ],
+            "norm": 0.1470171051911979,
+            "aligned_rate": 0.0
+          },
+          "yaw": {
+            "n": 0,
+            "frames": 0,
+            "eligible": false,
+            "opposed_rate": null
+          },
+          "median_points": 26.0,
+          "box_flags": {
+            "E1": {
+              "count": null,
+              "total": 5,
+              "rate": null,
+              "implemented": false
+            },
+            "E2": {
+              "count": 4,
+              "total": 5,
+              "rate": 0.8,
+              "implemented": true
+            },
+            "E3": {
+              "count": 0,
+              "total": 5,
+              "rate": 0.0,
+              "implemented": true
+            },
+            "E4": {
+              "count": null,
+              "total": 5,
+              "rate": null,
+              "implemented": false
+            },
+            "E5": {
+              "count": null,
+              "total": 5,
+              "rate": null,
+              "implemented": false
+            },
+            "E6": {
+              "count": 0,
+              "total": 5,
+              "rate": 0.0,
+              "implemented": true
+            },
+            "E7": {
+              "count": null,
+              "total": 5,
+              "rate": null,
+              "implemented": false
+            },
+            "E8": {
+              "count": null,
+              "total": 5,
+              "rate": null,
+              "implemented": false
+            }
+          }
+        }
+      },
+      "rules": {
+        "batch_rule_base": {
+          "flag": true,
+          "type": "L-Z",
+          "evidence": {
+            "status": "candidate_needs_review",
+            "class_name": "Car",
+            "peer_lots": 5,
+            "peer_median": 0.07913370018005361,
+            "peer_delta": 0.4387133533477785
+          }
+        },
+        "batch_rule_size": {
+          "flag": false,
+          "type": "L-NONE",
+          "evidence": {
+            "status": "not_triggered",
+            "class_name": "Car",
+            "peer_lots": 5,
+            "edges": {
+              "l": {
+                "reference_delta": 0.09673076923076929,
+                "peer_delta": 0.011353787484832623,
+                "peer_median": 4.0383,
+                "triggered": false
+              },
+              "w": {
+                "reference_delta": 0.04372222222222222,
+                "peer_delta": 0.008867392180572309,
+                "peer_median": 1.7367,
+                "triggered": false
+              },
+              "h": {
+                "reference_delta": 0.03512903225806441,
+                "peer_delta": 0.00013374795198450862,
+                "peer_median": 1.49535,
+                "triggered": false
+              }
+            }
+          }
+        },
+        "batch_rule_yaw": {
+          "flag": false,
+          "type": "L-NONE",
+          "evidence": {
+            "status": "insufficient_evidence",
+            "class_name": "Cyclist",
+            "peer_lots": 2,
+            "peer_median": 0.1937888198757764,
+            "peer_delta": null,
+            "camera_reviews_required": 2
+          }
+        },
+        "batch_rule_centroid": {
+          "flag": false,
+          "type": "L-NONE",
+          "evidence": {
+            "status": "not_triggered",
+            "class_name": "Car",
+            "peer_lots": 5,
+            "peer_median": 0.16400499980326563,
+            "peer_delta": 0.1906808648638645,
+            "limitation": "Occlusion can bias the visible point centroid"
+          }
+        }
+      },
+      "range_m": 50.0,
+      "screening_only": true,
+      "minimum_boxes": 20,
+      "minimum_frames": 3,
+      "median_base_car": -1.2297
+    },
+    "rule": "batch_rule_base"
+  }
+]
