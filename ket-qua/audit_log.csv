@@ -1,0 +1,3 @@
+lot,frame,box_id,class,pass,reviewer,opened,code,level,scope,fixed,note
+lo4,s05f09,p1,Car,2,P1,Y,E6,,box,Y,pp_id=949: nguoi dung xac nhan chu y xoa vi trong anh khong co Car that; snapshot t4_lo4_manual_3 van khong con box. Quyet dinh dua tren quan sat cua nguoi dung; AI khong xem anh. Muc loi chua duoc nguoi dung xac nhan. Khong tu tinh them luot cho cac lan Save khi chua biet co mo lai hay khong.
+lo4,s04f07,p22,Car,2,P1,Y,E4,,box,Y,"pp_id=823: nguoi dung xac nhan vat that la Truck, sua Car -> Truck va hinh hoc; snapshot t4_lo4_manual_3; E2/E3/E6 khong con co. Chieu rong 2.6596 m hoi ngoai Bang 4.3 Truck (max 2.6), nhung nam trong nguong rule_size ±15%; can doi chieu truc quan. Muc loi va kiem doc lap chua xac nhan."
