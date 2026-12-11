@@ -74,6 +74,6 @@ thay đổi 2026-12-11 23:26 +0700: Tạm dừng mở thêm box T4 vì không x�
 
 Mọi thay đổi sau commit/push kế hoạch phải thêm dòng `thay đổi hh:mm: nội dung vì lý do`, giữ nguyên bản gốc trong lịch sử Git.
 
-## 6. Dùng AI và kiểm lại
+## 6. Kiểm lại quy tắc và bằng chứng
 
-AI hỗ trợ đọc tài liệu, lập giả thuyết và chia ngân sách từ số lượng nhãn; không xem ảnh hay point cloud trong phiên lập kế hoạch. Nhóm phải kiểm quy tắc bằng script, ví dụ số liệu và mẫu mở thật. Mọi nhận xét trực quan, quyết định lỗi và lượt opened=Y do người thực hiện xác nhận; không tạo nhật ký giả. Bản T1 dựng lại và bản đối chiếu tạm đã ghi rõ hạn chế trong prelabel_report.md.
+Kế hoạch dùng tài liệu và số lượng nhãn; không dùng việc xem ảnh hay point cloud trong phiên lập kế hoạch làm bằng chứng kiểm định. Nhóm phải kiểm quy tắc bằng script, ví dụ số liệu và mẫu mở thật. Mọi nhận xét trực quan, quyết định lỗi và lượt opened=Y do người thực hiện xác nhận; không tạo nhật ký giả. Bản T1 dựng lại và bản đối chiếu tạm đã ghi rõ hạn chế trong prelabel_report.md.

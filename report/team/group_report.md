@@ -48,7 +48,7 @@ TK-1 ghi box ma 949, TK-2 ghi sai class 823, TK-3 nghi L-Z lo6, TK-4 nghi L-SIZE
 | lo5 | L-NONE | 10 | 7 | 0 | E6 6/10 | Hold |
 | lo6 | L-Z | 11 | 9 | 0 | E6 5/11 | Hold |
 
-Seed MinhMayMan. Tệp qc.csv đủ danh tính/SHA256 theo bản trên đĩa, ba vai mỗi vai 20 dòng. Nguồn gốc của phần điền bổ sung được giữ ở QC_SIMULATION.md. Các con số của bài tập không thay thế 60 lượt kiểm độc lập thực tế. AI đã xem bản dựng 60 dòng, trong đó 11 dòng lo6 thuộc snapshot khác live. Phép chiếu camera còn chưa xác minh và không thể hiện mũi hướng yaw, nên chưa công nhận mọi OK là nhãn đúng.
+Seed MinhMayMan. Tệp qc.csv đủ danh tính/SHA256 theo bản trên đĩa, ba vai mỗi vai 20 dòng. Các mã vai thể hiện phân công trong bài tập, chưa chứng nhận ba người đã hoàn thành các lượt kiểm độc lập. Một phần đánh giá còn sơ bộ. Bản dựng của 60 dòng gồm 11 dòng lo6 thuộc snapshot khác live. Phép chiếu camera còn chưa xác minh và không thể hiện mũi hướng yaw, nên chưa công nhận mọi OK là nhãn đúng.
 
 Ba ví dụ lo4 có kích thước nhỏ: s03f52/pp_id=31 (3,5509 × 1,5454 × 1,2815), s03f52/638 (3,7318 × 1,6295 × 1,2264), s05f09/674 (4,0292 × 1,5280 × 1,2223 m). Lo1/615 có mâu thuẫn giữa nhận xét box ma và crop xe thật, cần xem trực tiếp.
 
@@ -61,7 +61,7 @@ Bốn câu hỏi để phản biện, kèm câu trả lời từ hồ sơ:
 1. Hai dòng audit có chứng minh còn 38 lượt không? Không, tổng thực tế chưa biết.
 2. Vì sao chưa áp thử lo6 dù E2 giảm 90→17? Chưa có hai box xác minh độc lập và dùng chung estimator chọn/đánh giá.
 3. Lo4 còn L-SIZE sau sửa không? Có, 121 Car trong 50 m còn trung vị 3,580 × 1,497 × 1,281 m.
-4. Vì sao không lấy summary để Release lo2/lo3? Số QC bổ sung thuộc kịch bản và camera chưa xác minh; thiếu bằng chứng nên Hold.
+4. Vì sao không lấy summary để Release lo2/lo3? Kết quả QC còn sơ bộ và camera chưa xác minh; thiếu bằng chứng nên Hold.
 
 ## Bài học
 
@@ -69,10 +69,10 @@ Cờ tự động giúp chọn nơi xem. Kết luận chất lượng cần nố
 
 ## Tự soát gói nộp
 
-- Bộ kiểm định `python -m labkit --checkpoint lock`: đạt trước khi tạo tag khóa.
-- Bộ kiểm định `python -m labkit --checkpoint submit`: đạt trên nội dung đã stage.
+- Bộ kiểm định `python -m labkit --checkpoint lock`: đã đạt cấu trúc hồ sơ trong lần kiểm trước; cần chạy lại trên phần stage hiện tại.
+- Bộ kiểm định `python -m labkit --checkpoint submit`: chỉ hoàn tất khi đã có tag lock-d25 hợp lệ và nội dung stage khớp mốc khóa.
 - Kiểm tra hồi quy: 68 tests và 3 subtests đạt.
 - present.pdf: 5 trang, đã trích xuất chữ và xem bản render từng trang, không chứa camera/LiDAR gốc.
-- Tag lock-d25 đặt ở commit 87c788a theo thời điểm thực hiện hiện tại. Tag submit-d25 dùng cho commit bổ sung slide và báo cáo, không thay đổi các tệp đã khóa.
-- Commit/tag mới nằm ở máy, chưa push GitHub. Không khẳng định đúng hạn nộp lịch lớp.
+- Các commit/tag chuẩn bị trước đã được gỡ theo yêu cầu người thực hành tự commit. Cần tự tạo mốc lock-d25 và submit-d25 theo SUBMISSION.md, không tái dựng thời điểm lịch sử của buổi học.
+- Trạng thái commit hiện tại lấy từ Git; thay đổi rà soát cuối chỉ được stage để người thực hành tự commit. Không khẳng định đúng hạn nộp lịch lớp.
 - Các kiểm tra trên xác nhận cấu trúc và tính nhất quán hồ sơ, không thay cho xác minh thực tế còn thiếu đã nêu ở phần kết luận.

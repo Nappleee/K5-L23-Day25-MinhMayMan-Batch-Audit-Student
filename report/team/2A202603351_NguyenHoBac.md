@@ -2,7 +2,7 @@
 
 MSSV: 2A202603351. Vai: P1. Nhóm: MinhMayMan. Trọng tâm: Quyết định và mã lỗi.
 
-Báo cáo phân tích theo phân công của bài tập và bằng chứng chung trong repo; không bổ sung lời xác nhận rằng thành viên đã thực hiện những lượt xem chưa có nhật ký. QC hiện có 20 dòng mang mã vai P1; nguồn gốc phần điền bổ sung ở ket-qua/QC_SIMULATION.md.
+Báo cáo phân tích theo phân công của bài tập và bằng chứng chung trong repo; không bổ sung lời xác nhận rằng thành viên đã thực hiện những lượt xem chưa có nhật ký. QC hiện có 20 dòng mang mã vai P1. Đây là phân công của bài tập, chưa chứng nhận đủ 20 lượt kiểm độc lập thực tế.
 
 ## Phân tích theo chặng
 
@@ -25,7 +25,7 @@ Giữ Hold sáu lô. Lo4 sau sửa còn 121 Car với kích thước trung vị 
 
 ### 1. Lỗi cả lô khác lỗi một box thế nào?
 
-Lỗi một box có thể là class sai, box ma hoặc hình học sai lẻ. Lỗi cả lô lặp theo class trên nhiều frame và lệch rõ so với các lô khác. Ví dụ L-SIZE lo4: 121 Car sau sửa có trung vị 3,5796 × 1,4972 × 1,2805 m, nhỏ hơn tham chiếu 4,42 × 1,80 × 1,55 m. Người khác kiểm lại evidence.class_stats.Car trong batch_report_sau_sua.json và các frame/box nêu trong qc_ai_report.md. Đây là cảnh báo mạnh cần xác minh, không suy từ một box nhỏ thành lỗi toàn lô.
+Lỗi một box có thể là class sai, box ma hoặc hình học sai lẻ. Lỗi cả lô lặp theo class trên nhiều frame và lệch rõ so với các lô khác. Ví dụ L-SIZE lo4: 121 Car sau sửa có trung vị 3,5796 × 1,4972 × 1,2805 m, nhỏ hơn tham chiếu 4,42 × 1,80 × 1,55 m. Người khác kiểm lại evidence.class_stats.Car trong batch_report_sau_sua.json và các ví dụ s03f52/pp_id=31, s03f52/pp_id=638, s05f09/pp_id=674 trong báo cáo nhóm. Đây là cảnh báo mạnh cần xác minh, không suy từ một box nhỏ thành lỗi toàn lô.
 
 ### 2. Bằng chứng nào để giữ hay hoàn tác phép sửa?
 

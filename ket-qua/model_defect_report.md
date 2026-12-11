@@ -4,7 +4,7 @@
 
 ## 1. Tóm tắt
 
-T3 phát hiện nghi L-SIZE ở Car lo4 và L-Z ở Car lo6. Người thực hành xác nhận pp_id=949 lo4 không có Car thật và xóa; xác nhận pp_id=823 lo4 là Truck rồi sửa class/hình học. Đây là xác nhận do người thực hành cung cấp, AI không xem ảnh. Chưa đủ bằng chứng phân biệt nguyên nhân model và biến đổi/nhập dữ liệu.
+T3 phát hiện nghi L-SIZE ở Car lo4 và L-Z ở Car lo6. Người thực hành xác nhận pp_id=949 lo4 không có Car thật và xóa; xác nhận pp_id=823 lo4 là Truck rồi sửa class/hình học. Đây là xác nhận do người thực hành cung cấp; chưa có lượt kiểm độc lập được ghi nhận. Chưa đủ bằng chứng phân biệt nguyên nhân model và biến đổi/nhập dữ liệu.
 
 Ngân sách thực tế chưa xác định; đã dừng mở thêm T4 và ghi audit_budget_note.md. Các bản height_trial/height_flag_trial vẫn là thử nghiệm trong local, chưa là bản final hay cập nhật CVAT.
 

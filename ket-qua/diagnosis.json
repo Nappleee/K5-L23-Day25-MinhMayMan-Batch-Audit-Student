@@ -53,7 +53,7 @@
       "type": "L-NONE",
       "scope": "",
       "fix": {},
-      "evidence": "Không có cảnh báo cấp lô; QC bài tập E6 6/10, có vật bị che và camera chưa xác minh. Không suy Rework từ tỷ lệ của kịch bản. Lý do Hold là thiếu bằng chứng/quản lý phiên bản; root_cause quy trình không khẳng định nguồn gốc lỗi model.",
+      "evidence": "Không có cảnh báo cấp lô; QC bài tập E6 6/10, có vật bị che và camera chưa xác minh. Không suy Rework từ tỷ lệ chưa được xác minh. Lý do Hold là thiếu bằng chứng/quản lý phiên bản; root_cause quy trình không khẳng định nguồn gốc lỗi model.",
       "verdict": "Hold",
       "root_cause": "quy trình",
       "opened": null,

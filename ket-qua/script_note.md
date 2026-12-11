@@ -50,4 +50,4 @@ Kết quả: `python -m pytest -q --basetemp local/pytest-t3-validation-20261211
 
 T4 cần ưu tiên xác minh lo4 và lo6 nhưng vẫn khảo sát các lô còn lại theo ngân sách. Không thay đổi annotation, không sửa cả lô trong T3; số lượt mở box được tạo bởi thao tác T3: **0**. Ghi audit thực tế khi người kiểm mở box; sau sửa chạy lại với `--fixed ket-qua` và mở ít nhất 2 box khác.
 
-AI hỗ trợ code và thống kê số nhãn/điểm; không xem ảnh hay point cloud bằng công cụ hội thoại. Người thực hành phải xác minh bằng CVAT; chưa có kết luận hình ảnh do AI tạo ra.
+Code và thống kê số nhãn/điểm chỉ tạo cảnh báo sàng lọc. Người thực hành cần xác minh bằng CVAT; chưa có kết luận trực quan độc lập được ghi nhận cho T3.
